@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Dashboard for /var/www/app</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="_css/bootstrap.min.css?v=11.0.10" rel="stylesheet" type="text/css">
+  <link href="_css/nv.d3.min.css?v=11.0.10" rel="stylesheet" type="text/css">
+  <link href="_css/style.css?v=11.0.10" rel="stylesheet" type="text/css">
+  <link href="_css/custom.css" rel="stylesheet" type="text/css">
+ </head>
+ <body>
+  <header>
+   <div class="container-fluid">
+    <div class="row">
+     <div class="col-md-12">
+      <nav aria-label="breadcrumb">
+       <ol class="breadcrumb">
+         <li class="breadcrumb-item"><a href="index.html">/var/www/app</a></li>
+         <li class="breadcrumb-item active">(Dashboard)</li>
+
+       </ol>
+      </nav>
+     </div>
+    </div>
+   </div>
+  </header>
+  <div class="container-fluid">
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Classes</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="classCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="classComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Application/Queries/Order/GetOrder/GetOrderResponse.php.html#5">App\Application\Queries\Order\GetOrder\GetOrderResponse</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Application/Queries/Order/GetOrderPricing/GetOrderPricingQuery.php.html#7">App\Application\Queries\Order\GetOrderPricing\GetOrderPricingQuery</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Application/Queries/Order/GetOrderPricing/GetOrderPricingResponse.php.html#7">App\Application\Queries\Order\GetOrderPricing\GetOrderPricingResponse</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Documentation/Schemas/OrderSchema.php.html#10">App\Documentation\Schemas\OrderSchema</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Exceptions/OrderModificationException.php.html#7">App\Domain\Order\Exceptions\OrderModificationException</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Models/User.php.html#10">App\Models\User</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#9">App\Infrastructure\Services\Order\PaymentService</a></td><td class="text-right">2%</td></tr>
+       <tr><td><a href="Application/Queries/Order/GetOrderPricing/GetOrderPricingHandler.php.html#8">App\Application\Queries\Order\GetOrderPricing\GetOrderPricingHandler</a></td><td class="text-right">5%</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/ResponsePresenter.php.html#12">App\Infrastructure\Presenters\Api\ResponsePresenter</a></td><td class="text-right">14%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#13">App\Domain\Order\Entities\Order</a></td><td class="text-right">28%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#29">App\Http\Controllers\Api\OrderController</a></td><td class="text-right">42%</td></tr>
+       <tr><td><a href="Domain/Order/Events/OrderCreated.php.html#8">App\Domain\Order\Events\OrderCreated</a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="Infrastructure/Listeners/SendOrderConfirmationEmail.php.html#10">App\Infrastructure\Listeners\SendOrderConfirmationEmail</a></td><td class="text-right">57%</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/OrderItemId.php.html#7">App\Domain\Order\ValueObjects\OrderItemId</a></td><td class="text-right">62%</td></tr>
+       <tr><td><a href="Infrastructure/Events/LaravelDomainEventDispatcher.php.html#9">App\Infrastructure\Events\LaravelDomainEventDispatcher</a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Infrastructure/Repositories/Order/EloquentOrderRepository.php.html#13">App\Infrastructure\Repositories\Order\EloquentOrderRepository</a></td><td class="text-right">69%</td></tr>
+       <tr><td><a href="Http/Requests/UpdateOrderRequest.php.html#34">App\Http\Requests\UpdateOrderRequest</a></td><td class="text-right">70%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/OrderItem.php.html#8">App\Domain\Order\Entities\OrderItem</a></td><td class="text-right">73%</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/OrderPresenter.php.html#13">App\Infrastructure\Presenters\Api\OrderPresenter</a></td><td class="text-right">74%</td></tr>
+       <tr><td><a href="Application/DTOs/Order/MoneyDTO.php.html#5">App\Application\DTOs\Order\MoneyDTO</a></td><td class="text-right">77%</td></tr>
+       <tr><td><a href="Domain/Order/Services/OrderPricingService.php.html#19">App\Domain\Order\Services\OrderPricingService</a></td><td class="text-right">77%</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/CustomerName.php.html#5">App\Domain\Order\ValueObjects\CustomerName</a></td><td class="text-right">85%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#13">App\Domain\Order\Entities\Order</a></td><td class="text-right">620</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#9">App\Infrastructure\Services\Order\PaymentService</a></td><td class="text-right">256</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#29">App\Http\Controllers\Api\OrderController</a></td><td class="text-right">80</td></tr>
+       <tr><td><a href="Domain/Order/Entities/OrderItem.php.html#8">App\Domain\Order\Entities\OrderItem</a></td><td class="text-right">25</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/OrderPresenter.php.html#13">App\Infrastructure\Presenters\Api\OrderPresenter</a></td><td class="text-right">17</td></tr>
+       <tr><td><a href="Infrastructure/Repositories/Order/EloquentOrderRepository.php.html#13">App\Infrastructure\Repositories\Order\EloquentOrderRepository</a></td><td class="text-right">15</td></tr>
+       <tr><td><a href="Application/DTOs/Order/MoneyDTO.php.html#5">App\Application\DTOs\Order\MoneyDTO</a></td><td class="text-right">14</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/CustomerName.php.html#5">App\Domain\Order\ValueObjects\CustomerName</a></td><td class="text-right">14</td></tr>
+       <tr><td><a href="Application/Queries/Order/GetOrderPricing/GetOrderPricingHandler.php.html#8">App\Application\Queries\Order\GetOrderPricing\GetOrderPricingHandler</a></td><td class="text-right">10</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/OrderItemId.php.html#7">App\Domain\Order\ValueObjects\OrderItemId</a></td><td class="text-right">9</td></tr>
+       <tr><td><a href="Domain/Order/Services/OrderPricingService.php.html#19">App\Domain\Order\Services\OrderPricingService</a></td><td class="text-right">7</td></tr>
+       <tr><td><a href="Http/Requests/UpdateOrderRequest.php.html#34">App\Http\Requests\UpdateOrderRequest</a></td><td class="text-right">5</td></tr>
+       <tr><td><a href="Infrastructure/Listeners/SendOrderConfirmationEmail.php.html#10">App\Infrastructure\Listeners\SendOrderConfirmationEmail</a></td><td class="text-right">2</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Methods</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="methodCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="methodComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Application/Queries/Order/GetOrder/GetOrderResponse.php.html#7"><abbr title="App\Application\Queries\Order\GetOrder\GetOrderResponse::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Application/Queries/Order/GetOrder/GetOrderResponse.php.html#8"><abbr title="App\Application\Queries\Order\GetOrder\GetOrderResponse::toArray">toArray</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Application/Queries/Order/GetOrderPricing/GetOrderPricingHandler.php.html#15"><abbr title="App\Application\Queries\Order\GetOrderPricing\GetOrderPricingHandler::handle">handle</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Application/Queries/Order/GetOrderPricing/GetOrderPricingQuery.php.html#9"><abbr title="App\Application\Queries\Order\GetOrderPricing\GetOrderPricingQuery::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Application/Queries/Order/GetOrderPricing/GetOrderPricingResponse.php.html#9"><abbr title="App\Application\Queries\Order\GetOrderPricing\GetOrderPricingResponse::__construct">__construct</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Application/Queries/Order/GetOrderPricing/GetOrderPricingResponse.php.html#18"><abbr title="App\Application\Queries\Order\GetOrderPricing\GetOrderPricingResponse::toArray">toArray</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Documentation/Schemas/OrderSchema.php.html#35"><abbr title="App\Documentation\Schemas\OrderSchema::order">order</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Documentation/Schemas/OrderSchema.php.html#50"><abbr title="App\Documentation\Schemas\OrderSchema::orderItem">orderItem</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#165"><abbr title="App\Domain\Order\Entities\Order::updateStatus">updateStatus</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#223"><abbr title="App\Domain\Order\Entities\Order::addItem">addItem</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#251"><abbr title="App\Domain\Order\Entities\Order::removeItem">removeItem</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#283"><abbr title="App\Domain\Order\Entities\Order::findItem">findItem</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/OrderItem.php.html#80"><abbr title="App\Domain\Order\Entities\OrderItem::updateQuantity">updateQuantity</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/OrderItem.php.html#88"><abbr title="App\Domain\Order\Entities\OrderItem::updateUnitPrice">updateUnitPrice</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/OrderItem.php.html#93"><abbr title="App\Domain\Order\Entities\OrderItem::updateDescription">updateDescription</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/OrderItem.php.html#111"><abbr title="App\Domain\Order\Entities\OrderItem::equals">equals</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Events/OrderCreated.php.html#23"><abbr title="App\Domain\Order\Events\OrderCreated::occurredOn">occurredOn</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Events/OrderCreated.php.html#28"><abbr title="App\Domain\Order\Events\OrderCreated::eventName">eventName</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Exceptions/OrderModificationException.php.html#26"><abbr title="App\Domain\Order\Exceptions\OrderModificationException::withContext">withContext</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Exceptions/OrderModificationException.php.html#33"><abbr title="App\Domain\Order\Exceptions\OrderModificationException::getContext">getContext</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/OrderItemId.php.html#34"><abbr title="App\Domain\Order\ValueObjects\OrderItemId::equals">equals</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/OrderItemId.php.html#39"><abbr title="App\Domain\Order\ValueObjects\OrderItemId::__toString">__toString</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/OrderStatus.php.html#85"><abbr title="App\Domain\Order\ValueObjects\OrderStatus::isDelivered">isDelivered</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/OrderStatus.php.html#90"><abbr title="App\Domain\Order\ValueObjects\OrderStatus::isCancelled">isCancelled</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#396"><abbr title="App\Http\Controllers\Api\OrderController::processPayment">processPayment</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#488"><abbr title="App\Http\Controllers\Api\OrderController::getPricing">getPricing</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Requests/UpdateOrderRequest.php.html#52"><abbr title="App\Http\Requests\UpdateOrderRequest::getCustomerName">getCustomerName</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Events/LaravelDomainEventDispatcher.php.html#20"><abbr title="App\Infrastructure\Events\LaravelDomainEventDispatcher::subscribe">subscribe</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/OrderPresenter.php.html#55"><abbr title="App\Infrastructure\Presenters\Api\OrderPresenter::presentCollection">presentCollection</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/OrderPresenter.php.html#99"><abbr title="App\Infrastructure\Presenters\Api\OrderPresenter::calculateTotalValue">calculateTotalValue</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/ResponsePresenter.php.html#14"><abbr title="App\Infrastructure\Presenters\Api\ResponsePresenter::present">present</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/ResponsePresenter.php.html#33"><abbr title="App\Infrastructure\Presenters\Api\ResponsePresenter::presentError">presentError</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/ResponsePresenter.php.html#44"><abbr title="App\Infrastructure\Presenters\Api\ResponsePresenter::presentCreated">presentCreated</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/ResponsePresenter.php.html#54"><abbr title="App\Infrastructure\Presenters\Api\ResponsePresenter::presentNotFound">presentNotFound</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/ResponsePresenter.php.html#64"><abbr title="App\Infrastructure\Presenters\Api\ResponsePresenter::presentPaginated">presentPaginated</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Repositories/Order/EloquentOrderRepository.php.html#98"><abbr title="App\Infrastructure\Repositories\Order\EloquentOrderRepository::findByTotalPriceRange">findByTotalPriceRange</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#25"><abbr title="App\Infrastructure\Services\Order\PaymentService::processPayment">processPayment</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#80"><abbr title="App\Infrastructure\Services\Order\PaymentService::processRefund">processRefund</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#126"><abbr title="App\Infrastructure\Services\Order\PaymentService::validatePaymentMethod">validatePaymentMethod</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#143"><abbr title="App\Infrastructure\Services\Order\PaymentService::getPaymentStatus">getPaymentStatus</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#171"><abbr title="App\Infrastructure\Services\Order\PaymentService::callPaymentGateway">callPaymentGateway</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#202"><abbr title="App\Infrastructure\Services\Order\PaymentService::callRefundGateway">callRefundGateway</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#222"><abbr title="App\Infrastructure\Services\Order\PaymentService::callStatusCheck">callStatusCheck</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#235"><abbr title="App\Infrastructure\Services\Order\PaymentService::getSupportedPaymentMethods">getSupportedPaymentMethods</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Models/User.php.html#41"><abbr title="App\Models\User::casts">casts</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#104"><abbr title="App\Domain\Order\Entities\Order::validateCustomer">validateCustomer</abbr></a></td><td class="text-right">16%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#40"><abbr title="App\Domain\Order\Entities\Order::validateItems">validateItems</abbr></a></td><td class="text-right">22%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#216"><abbr title="App\Http\Controllers\Api\OrderController::index">index</abbr></a></td><td class="text-right">40%</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/OrderPresenter.php.html#15"><abbr title="App\Infrastructure\Presenters\Api\OrderPresenter::present">present</abbr></a></td><td class="text-right">40%</td></tr>
+       <tr><td><a href="Application/DTOs/Order/MoneyDTO.php.html#7"><abbr title="App\Application\DTOs\Order\MoneyDTO::__construct">__construct</abbr></a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#145"><abbr title="App\Http\Controllers\Api\OrderController::show">show</abbr></a></td><td class="text-right">54%</td></tr>
+       <tr><td><a href="Infrastructure/Listeners/SendOrderConfirmationEmail.php.html#12"><abbr title="App\Infrastructure\Listeners\SendOrderConfirmationEmail::handle">handle</abbr></a></td><td class="text-right">57%</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/OrderPresenter.php.html#87"><abbr title="App\Infrastructure\Presenters\Api\OrderPresenter::getStatusLabel">getStatusLabel</abbr></a></td><td class="text-right">62%</td></tr>
+       <tr><td><a href="Application/DTOs/Order/MoneyDTO.php.html#26"><abbr title="App\Application\DTOs\Order\MoneyDTO::add">add</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Application/DTOs/Order/MoneyDTO.php.html#34"><abbr title="App\Application\DTOs\Order\MoneyDTO::subtract">subtract</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Application/DTOs/Order/MoneyDTO.php.html#46"><abbr title="App\Application\DTOs\Order\MoneyDTO::multiply">multiply</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Domain/Order/Services/OrderPricingService.php.html#45"><abbr title="App\Domain\Order\Services\OrderPricingService::calculateBulkItemDiscount">calculateBulkItemDiscount</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/CustomerName.php.html#51"><abbr title="App\Domain\Order\ValueObjects\CustomerName::validate">validate</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/OrderItemId.php.html#21"><abbr title="App\Domain\Order\ValueObjects\OrderItemId::fromString">fromString</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Domain/Order/Services/OrderPricingService.php.html#25"><abbr title="App\Domain\Order\Services\OrderPricingService::calculateVolumeDiscount">calculateVolumeDiscount</abbr></a></td><td class="text-right">71%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#74"><abbr title="App\Http\Controllers\Api\OrderController::store">store</abbr></a></td><td class="text-right">72%</td></tr>
+       <tr><td><a href="Domain/Order/Entities/OrderItem.php.html#17"><abbr title="App\Domain\Order\Entities\OrderItem::__construct">__construct</abbr></a></td><td class="text-right">75%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#40"><abbr title="App\Domain\Order\Entities\Order::validateItems">validateItems</abbr></a></td><td class="text-right">47</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#251"><abbr title="App\Domain\Order\Entities\Order::removeItem">removeItem</abbr></a></td><td class="text-right">30</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#165"><abbr title="App\Domain\Order\Entities\Order::updateStatus">updateStatus</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#223"><abbr title="App\Domain\Order\Entities\Order::addItem">addItem</abbr></a></td><td class="text-right">20</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#283"><abbr title="App\Domain\Order\Entities\Order::findItem">findItem</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#396"><abbr title="App\Http\Controllers\Api\OrderController::processPayment">processPayment</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#488"><abbr title="App\Http\Controllers\Api\OrderController::getPricing">getPricing</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#25"><abbr title="App\Infrastructure\Services\Order\PaymentService::processPayment">processPayment</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#171"><abbr title="App\Infrastructure\Services\Order\PaymentService::callPaymentGateway">callPaymentGateway</abbr></a></td><td class="text-right">12</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/OrderPresenter.php.html#87"><abbr title="App\Infrastructure\Presenters\Api\OrderPresenter::getStatusLabel">getStatusLabel</abbr></a></td><td class="text-right">9</td></tr>
+       <tr><td><a href="Application/Queries/Order/GetOrderPricing/GetOrderPricingHandler.php.html#15"><abbr title="App\Application\Queries\Order\GetOrderPricing\GetOrderPricingHandler::handle">handle</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Domain/Order/Entities/OrderItem.php.html#80"><abbr title="App\Domain\Order\Entities\OrderItem::updateQuantity">updateQuantity</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Domain/Order/Entities/OrderItem.php.html#93"><abbr title="App\Domain\Order\Entities\OrderItem::updateDescription">updateDescription</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Http/Requests/UpdateOrderRequest.php.html#52"><abbr title="App\Http\Requests\UpdateOrderRequest::getCustomerName">getCustomerName</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Infrastructure/Repositories/Order/EloquentOrderRepository.php.html#98"><abbr title="App\Infrastructure\Repositories\Order\EloquentOrderRepository::findByTotalPriceRange">findByTotalPriceRange</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#80"><abbr title="App\Infrastructure\Services\Order\PaymentService::processRefund">processRefund</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#143"><abbr title="App\Infrastructure\Services\Order\PaymentService::getPaymentStatus">getPaymentStatus</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Infrastructure/Services/Order/PaymentService.php.html#202"><abbr title="App\Infrastructure\Services\Order\PaymentService::callRefundGateway">callRefundGateway</abbr></a></td><td class="text-right">6</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/CustomerName.php.html#51"><abbr title="App\Domain\Order\ValueObjects\CustomerName::validate">validate</abbr></a></td><td class="text-right">5</td></tr>
+       <tr><td><a href="Domain/Order/Entities/OrderItem.php.html#17"><abbr title="App\Domain\Order\Entities\OrderItem::__construct">__construct</abbr></a></td><td class="text-right">5</td></tr>
+       <tr><td><a href="Infrastructure/Presenters/Api/OrderPresenter.php.html#15"><abbr title="App\Infrastructure\Presenters\Api\OrderPresenter::present">present</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="Domain/Order/Entities/Order.php.html#104"><abbr title="App\Domain\Order\Entities\Order::validateCustomer">validateCustomer</abbr></a></td><td class="text-right">4</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#145"><abbr title="App\Http\Controllers\Api\OrderController::show">show</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="Application/DTOs/Order/MoneyDTO.php.html#34"><abbr title="App\Application\DTOs\Order\MoneyDTO::subtract">subtract</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="Domain/Order/Services/OrderPricingService.php.html#45"><abbr title="App\Domain\Order\Services\OrderPricingService::calculateBulkItemDiscount">calculateBulkItemDiscount</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="Domain/Order/Services/OrderPricingService.php.html#25"><abbr title="App\Domain\Order\Services\OrderPricingService::calculateVolumeDiscount">calculateVolumeDiscount</abbr></a></td><td class="text-right">3</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#216"><abbr title="App\Http\Controllers\Api\OrderController::index">index</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Application/DTOs/Order/MoneyDTO.php.html#7"><abbr title="App\Application\DTOs\Order\MoneyDTO::__construct">__construct</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Infrastructure/Listeners/SendOrderConfirmationEmail.php.html#12"><abbr title="App\Infrastructure\Listeners\SendOrderConfirmationEmail::handle">handle</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Application/DTOs/Order/MoneyDTO.php.html#26"><abbr title="App\Application\DTOs\Order\MoneyDTO::add">add</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Application/DTOs/Order/MoneyDTO.php.html#46"><abbr title="App\Application\DTOs\Order\MoneyDTO::multiply">multiply</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Domain/Order/ValueObjects/OrderItemId.php.html#21"><abbr title="App\Domain\Order\ValueObjects\OrderItemId::fromString">fromString</abbr></a></td><td class="text-right">2</td></tr>
+       <tr><td><a href="Http/Controllers/Api/OrderController.php.html#74"><abbr title="App\Http\Controllers\Api\OrderController::store">store</abbr></a></td><td class="text-right">2</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <footer>
+    <hr/>
+    <p>
+     <small>Generated by <a href="https://github.com/sebastianbergmann/php-code-coverage" target="_top">php-code-coverage 11.0.10</a> using <a href="https://www.php.net/" target="_top">PHP 8.2.29</a> and <a href="https://phpunit.de/">PHPUnit 11.5.29</a> at Fri Aug 22 17:20:52 UTC 2025.</small>
+    </p>
+   </footer>
+  </div>
+  <script src="_js/jquery.min.js?v=11.0.10" type="text/javascript"></script>
+  <script src="_js/d3.min.js?v=11.0.10" type="text/javascript"></script>
+  <script src="_js/nv.d3.min.js?v=11.0.10" type="text/javascript"></script>
+  <script type="text/javascript">
+$(document).ready(function() {
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#classCoverageDistribution svg')
+      .datum(getCoverageDistributionData([6,2,1,1,0,1,2,3,5,1,1,17], "Class Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.multiBarChart();
+    chart.tooltips(false)
+      .showControls(false)
+      .showLegend(false)
+      .reduceXTicks(false)
+      .staggerLabels(true)
+      .yAxis.tickFormat(d3.format('d'));
+
+    d3.select('#methodCoverageDistribution svg')
+      .datum(getCoverageDistributionData([45,0,1,1,0,2,3,7,3,0,1,100], "Method Coverage"))
+      .transition().duration(500).call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getCoverageDistributionData(data, label) {
+    var labels = [
+      '0%',
+      '0-10%',
+      '10-20%',
+      '20-30%',
+      '30-40%',
+      '40-50%',
+      '50-60%',
+      '60-70%',
+      '70-80%',
+      '80-90%',
+      '90-100%',
+      '100%'
+    ];
+    var values = [];
+    $.each(labels, function(key) {
+      values.push({x: labels[key], y: data[key]});
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Cyclomatic Complexity');
+
+    d3.select('#classComplexity svg')
+      .datum(getComplexityData([[100,1,"<a href=\"Application\/Commands\/Order\/CreateOrder\/CreateOrderCommand.php.html#7\">App\\Application\\Commands\\Order\\CreateOrder\\CreateOrderCommand<\/a>"],[100,3,"<a href=\"Application\/Commands\/Order\/CreateOrder\/CreateOrderHandler.php.html#11\">App\\Application\\Commands\\Order\\CreateOrder\\CreateOrderHandler<\/a>"],[100,1,"<a href=\"Application\/Commands\/Order\/DeleteOrder\/DeleteOrderCommand.php.html#7\">App\\Application\\Commands\\Order\\DeleteOrder\\DeleteOrderCommand<\/a>"],[100,2,"<a href=\"Application\/Commands\/Order\/DeleteOrder\/DeleteOrderHandler.php.html#7\">App\\Application\\Commands\\Order\\DeleteOrder\\DeleteOrderHandler<\/a>"],[100,1,"<a href=\"Application\/Commands\/Order\/UpdateOrder\/UpdateOrderCommand.php.html#8\">App\\Application\\Commands\\Order\\UpdateOrder\\UpdateOrderCommand<\/a>"],[100,4,"<a href=\"Application\/Commands\/Order\/UpdateOrder\/UpdateOrderHandler.php.html#7\">App\\Application\\Commands\\Order\\UpdateOrder\\UpdateOrderHandler<\/a>"],[77.27272727272727,13,"<a href=\"Application\/DTOs\/Order\/MoneyDTO.php.html#5\">App\\Application\\DTOs\\Order\\MoneyDTO<\/a>"],[100,2,"<a href=\"Application\/Queries\/Order\/GetOrder\/GetOrderHandler.php.html#8\">App\\Application\\Queries\\Order\\GetOrder\\GetOrderHandler<\/a>"],[100,1,"<a href=\"Application\/Queries\/Order\/GetOrder\/GetOrderQuery.php.html#7\">App\\Application\\Queries\\Order\\GetOrder\\GetOrderQuery<\/a>"],[0,2,"<a href=\"Application\/Queries\/Order\/GetOrder\/GetOrderResponse.php.html#5\">App\\Application\\Queries\\Order\\GetOrder\\GetOrderResponse<\/a>"],[5.88235294117647,3,"<a href=\"Application\/Queries\/Order\/GetOrderPricing\/GetOrderPricingHandler.php.html#8\">App\\Application\\Queries\\Order\\GetOrderPricing\\GetOrderPricingHandler<\/a>"],[0,1,"<a href=\"Application\/Queries\/Order\/GetOrderPricing\/GetOrderPricingQuery.php.html#7\">App\\Application\\Queries\\Order\\GetOrderPricing\\GetOrderPricingQuery<\/a>"],[0,2,"<a href=\"Application\/Queries\/Order\/GetOrderPricing\/GetOrderPricingResponse.php.html#7\">App\\Application\\Queries\\Order\\GetOrderPricing\\GetOrderPricingResponse<\/a>"],[100,2,"<a href=\"Application\/Queries\/Order\/ListOrders\/ListOrdersHandler.php.html#7\">App\\Application\\Queries\\Order\\ListOrders\\ListOrdersHandler<\/a>"],[100,1,"<a href=\"Application\/Queries\/Order\/ListOrders\/ListOrdersQuery.php.html#5\">App\\Application\\Queries\\Order\\ListOrders\\ListOrdersQuery<\/a>"],[0,2,"<a href=\"Documentation\/Schemas\/OrderSchema.php.html#10\">App\\Documentation\\Schemas\\OrderSchema<\/a>"],[28.666666666666668,40,"<a href=\"Domain\/Order\/Entities\/Order.php.html#13\">App\\Domain\\Order\\Entities\\Order<\/a>"],[73.52941176470588,19,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#8\">App\\Domain\\Order\\Entities\\OrderItem<\/a>"],[50,4,"<a href=\"Domain\/Order\/Events\/OrderCreated.php.html#8\">App\\Domain\\Order\\Events\\OrderCreated<\/a>"],[0,2,"<a href=\"Domain\/Order\/Exceptions\/OrderModificationException.php.html#7\">App\\Domain\\Order\\Exceptions\\OrderModificationException<\/a>"],[77.77777777777779,7,"<a href=\"Domain\/Order\/Services\/OrderPricingService.php.html#19\">App\\Domain\\Order\\Services\\OrderPricingService<\/a>"],[85,14,"<a href=\"Domain\/Order\/ValueObjects\/CustomerName.php.html#5\">App\\Domain\\Order\\ValueObjects\\CustomerName<\/a>"],[100,10,"<a href=\"Domain\/Order\/ValueObjects\/OrderId.php.html#5\">App\\Domain\\Order\\ValueObjects\\OrderId<\/a>"],[62.5,7,"<a href=\"Domain\/Order\/ValueObjects\/OrderItemId.php.html#7\">App\\Domain\\Order\\ValueObjects\\OrderItemId<\/a>"],[93.33333333333333,17,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#5\">App\\Domain\\Order\\ValueObjects\\OrderStatus<\/a>"],[42.1875,18,"<a href=\"Http\/Controllers\/Api\/OrderController.php.html#29\">App\\Http\\Controllers\\Api\\OrderController<\/a>"],[100,0,"<a href=\"Http\/Controllers\/Controller.php.html#15\">App\\Http\\Controllers\\Controller<\/a>"],[100,4,"<a href=\"Http\/Requests\/CreateOrderRequest.php.html#35\">App\\Http\\Requests\\CreateOrderRequest<\/a>"],[70.83333333333334,5,"<a href=\"Http\/Requests\/UpdateOrderRequest.php.html#34\">App\\Http\\Requests\\UpdateOrderRequest<\/a>"],[66.66666666666666,3,"<a href=\"Infrastructure\/Events\/LaravelDomainEventDispatcher.php.html#9\">App\\Infrastructure\\Events\\LaravelDomainEventDispatcher<\/a>"],[57.14285714285714,2,"<a href=\"Infrastructure\/Listeners\/SendOrderConfirmationEmail.php.html#10\">App\\Infrastructure\\Listeners\\SendOrderConfirmationEmail<\/a>"],[74.60317460317461,14,"<a href=\"Infrastructure\/Presenters\/Api\/OrderPresenter.php.html#13\">App\\Infrastructure\\Presenters\\Api\\OrderPresenter<\/a>"],[14.285714285714285,6,"<a href=\"Infrastructure\/Presenters\/Api\/ResponsePresenter.php.html#12\">App\\Infrastructure\\Presenters\\Api\\ResponsePresenter<\/a>"],[69.73684210526315,12,"<a href=\"Infrastructure\/Repositories\/Order\/EloquentOrderRepository.php.html#13\">App\\Infrastructure\\Repositories\\Order\\EloquentOrderRepository<\/a>"],[2.0689655172413794,16,"<a href=\"Infrastructure\/Services\/Order\/PaymentService.php.html#9\">App\\Infrastructure\\Services\\Order\\PaymentService<\/a>"],[100,2,"<a href=\"Mail\/OrderConfirmation.php.html#10\">App\\Mail\\OrderConfirmation<\/a>"],[100,0,"<a href=\"Models\/Order.php.html#8\">App\\Models\\Order<\/a>"],[0,1,"<a href=\"Models\/User.php.html#10\">App\\Models\\User<\/a>"],[100,2,"<a href=\"Providers\/AppServiceProvider.php.html#17\">App\\Providers\\AppServiceProvider<\/a>"],[100,1,"<a href=\"Providers\/EventServiceProvider.php.html#9\">App\\Providers\\EventServiceProvider<\/a>"]], 'Class Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  nv.addGraph(function() {
+    var chart = nv.models.scatterChart()
+      .showDistX(true)
+      .showDistY(true)
+      .showLegend(false)
+      .forceX([0, 100]);
+    chart.tooltipContent(function(graph) {
+      return '<p>' + graph.point.class + '</p>';
+    });
+
+    chart.xAxis.axisLabel('Code Coverage (in percent)');
+    chart.yAxis.axisLabel('Method Complexity');
+
+    d3.select('#methodComplexity svg')
+      .datum(getComplexityData([[100,1,"<a href=\"Application\/Commands\/Order\/CreateOrder\/CreateOrderCommand.php.html#9\">App\\Application\\Commands\\Order\\CreateOrder\\CreateOrderCommand::__construct<\/a>"],[100,1,"<a href=\"Application\/Commands\/Order\/CreateOrder\/CreateOrderHandler.php.html#13\">App\\Application\\Commands\\Order\\CreateOrder\\CreateOrderHandler::__construct<\/a>"],[100,2,"<a href=\"Application\/Commands\/Order\/CreateOrder\/CreateOrderHandler.php.html#19\">App\\Application\\Commands\\Order\\CreateOrder\\CreateOrderHandler::handle<\/a>"],[100,1,"<a href=\"Application\/Commands\/Order\/DeleteOrder\/DeleteOrderCommand.php.html#9\">App\\Application\\Commands\\Order\\DeleteOrder\\DeleteOrderCommand::__construct<\/a>"],[100,1,"<a href=\"Application\/Commands\/Order\/DeleteOrder\/DeleteOrderHandler.php.html#9\">App\\Application\\Commands\\Order\\DeleteOrder\\DeleteOrderHandler::__construct<\/a>"],[100,1,"<a href=\"Application\/Commands\/Order\/DeleteOrder\/DeleteOrderHandler.php.html#11\">App\\Application\\Commands\\Order\\DeleteOrder\\DeleteOrderHandler::handle<\/a>"],[100,1,"<a href=\"Application\/Commands\/Order\/UpdateOrder\/UpdateOrderCommand.php.html#10\">App\\Application\\Commands\\Order\\UpdateOrder\\UpdateOrderCommand::__construct<\/a>"],[100,1,"<a href=\"Application\/Commands\/Order\/UpdateOrder\/UpdateOrderHandler.php.html#9\">App\\Application\\Commands\\Order\\UpdateOrder\\UpdateOrderHandler::__construct<\/a>"],[100,3,"<a href=\"Application\/Commands\/Order\/UpdateOrder\/UpdateOrderHandler.php.html#11\">App\\Application\\Commands\\Order\\UpdateOrder\\UpdateOrderHandler::handle<\/a>"],[50,2,"<a href=\"Application\/DTOs\/Order\/MoneyDTO.php.html#7\">App\\Application\\DTOs\\Order\\MoneyDTO::__construct<\/a>"],[100,1,"<a href=\"Application\/DTOs\/Order\/MoneyDTO.php.html#16\">App\\Application\\DTOs\\Order\\MoneyDTO::getAmount<\/a>"],[100,1,"<a href=\"Application\/DTOs\/Order\/MoneyDTO.php.html#21\">App\\Application\\DTOs\\Order\\MoneyDTO::getCurrency<\/a>"],[66.66666666666666,2,"<a href=\"Application\/DTOs\/Order\/MoneyDTO.php.html#26\">App\\Application\\DTOs\\Order\\MoneyDTO::add<\/a>"],[66.66666666666666,3,"<a href=\"Application\/DTOs\/Order\/MoneyDTO.php.html#34\">App\\Application\\DTOs\\Order\\MoneyDTO::subtract<\/a>"],[66.66666666666666,2,"<a href=\"Application\/DTOs\/Order\/MoneyDTO.php.html#46\">App\\Application\\DTOs\\Order\\MoneyDTO::multiply<\/a>"],[100,1,"<a href=\"Application\/DTOs\/Order\/MoneyDTO.php.html#54\">App\\Application\\DTOs\\Order\\MoneyDTO::format<\/a>"],[100,1,"<a href=\"Application\/DTOs\/Order\/MoneyDTO.php.html#59\">App\\Application\\DTOs\\Order\\MoneyDTO::toArray<\/a>"],[100,1,"<a href=\"Application\/Queries\/Order\/GetOrder\/GetOrderHandler.php.html#10\">App\\Application\\Queries\\Order\\GetOrder\\GetOrderHandler::__construct<\/a>"],[100,1,"<a href=\"Application\/Queries\/Order\/GetOrder\/GetOrderHandler.php.html#12\">App\\Application\\Queries\\Order\\GetOrder\\GetOrderHandler::handle<\/a>"],[100,1,"<a href=\"Application\/Queries\/Order\/GetOrder\/GetOrderQuery.php.html#9\">App\\Application\\Queries\\Order\\GetOrder\\GetOrderQuery::__construct<\/a>"],[0,1,"<a href=\"Application\/Queries\/Order\/GetOrder\/GetOrderResponse.php.html#7\">App\\Application\\Queries\\Order\\GetOrder\\GetOrderResponse::__construct<\/a>"],[0,1,"<a href=\"Application\/Queries\/Order\/GetOrder\/GetOrderResponse.php.html#8\">App\\Application\\Queries\\Order\\GetOrder\\GetOrderResponse::toArray<\/a>"],[100,1,"<a href=\"Application\/Queries\/Order\/GetOrderPricing\/GetOrderPricingHandler.php.html#10\">App\\Application\\Queries\\Order\\GetOrderPricing\\GetOrderPricingHandler::__construct<\/a>"],[0,2,"<a href=\"Application\/Queries\/Order\/GetOrderPricing\/GetOrderPricingHandler.php.html#15\">App\\Application\\Queries\\Order\\GetOrderPricing\\GetOrderPricingHandler::handle<\/a>"],[0,1,"<a href=\"Application\/Queries\/Order\/GetOrderPricing\/GetOrderPricingQuery.php.html#9\">App\\Application\\Queries\\Order\\GetOrderPricing\\GetOrderPricingQuery::__construct<\/a>"],[0,1,"<a href=\"Application\/Queries\/Order\/GetOrderPricing\/GetOrderPricingResponse.php.html#9\">App\\Application\\Queries\\Order\\GetOrderPricing\\GetOrderPricingResponse::__construct<\/a>"],[0,1,"<a href=\"Application\/Queries\/Order\/GetOrderPricing\/GetOrderPricingResponse.php.html#18\">App\\Application\\Queries\\Order\\GetOrderPricing\\GetOrderPricingResponse::toArray<\/a>"],[100,1,"<a href=\"Application\/Queries\/Order\/ListOrders\/ListOrdersHandler.php.html#9\">App\\Application\\Queries\\Order\\ListOrders\\ListOrdersHandler::__construct<\/a>"],[100,1,"<a href=\"Application\/Queries\/Order\/ListOrders\/ListOrdersHandler.php.html#11\">App\\Application\\Queries\\Order\\ListOrders\\ListOrdersHandler::handle<\/a>"],[100,1,"<a href=\"Application\/Queries\/Order\/ListOrders\/ListOrdersQuery.php.html#7\">App\\Application\\Queries\\Order\\ListOrders\\ListOrdersQuery::__construct<\/a>"],[0,1,"<a href=\"Documentation\/Schemas\/OrderSchema.php.html#35\">App\\Documentation\\Schemas\\OrderSchema::order<\/a>"],[0,1,"<a href=\"Documentation\/Schemas\/OrderSchema.php.html#50\">App\\Documentation\\Schemas\\OrderSchema::orderItem<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/Order.php.html#21\">App\\Domain\\Order\\Entities\\Order::__construct<\/a>"],[22.22222222222222,9,"<a href=\"Domain\/Order\/Entities\/Order.php.html#40\">App\\Domain\\Order\\Entities\\Order::validateItems<\/a>"],[16.666666666666664,2,"<a href=\"Domain\/Order\/Entities\/Order.php.html#104\">App\\Domain\\Order\\Entities\\Order::validateCustomer<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/Order.php.html#115\">App\\Domain\\Order\\Entities\\Order::getId<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/Order.php.html#120\">App\\Domain\\Order\\Entities\\Order::setId<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/Order.php.html#125\">App\\Domain\\Order\\Entities\\Order::getCustomerName<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/Order.php.html#130\">App\\Domain\\Order\\Entities\\Order::getCustomerEmail<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/Order.php.html#142\">App\\Domain\\Order\\Entities\\Order::setCustomerName<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/Order.php.html#151\">App\\Domain\\Order\\Entities\\Order::getItems<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/Order.php.html#156\">App\\Domain\\Order\\Entities\\Order::getStatus<\/a>"],[0,4,"<a href=\"Domain\/Order\/Entities\/Order.php.html#165\">App\\Domain\\Order\\Entities\\Order::updateStatus<\/a>"],[100,2,"<a href=\"Domain\/Order\/Entities\/Order.php.html#200\">App\\Domain\\Order\\Entities\\Order::totalPrice<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/Order.php.html#213\">App\\Domain\\Order\\Entities\\Order::updateItems<\/a>"],[0,4,"<a href=\"Domain\/Order\/Entities\/Order.php.html#223\">App\\Domain\\Order\\Entities\\Order::addItem<\/a>"],[0,5,"<a href=\"Domain\/Order\/Entities\/Order.php.html#251\">App\\Domain\\Order\\Entities\\Order::removeItem<\/a>"],[0,3,"<a href=\"Domain\/Order\/Entities\/Order.php.html#283\">App\\Domain\\Order\\Entities\\Order::findItem<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/Order.php.html#293\">App\\Domain\\Order\\Entities\\Order::getItemCount<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/Order.php.html#298\">App\\Domain\\Order\\Entities\\Order::toArray<\/a>"],[75,5,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#17\">App\\Domain\\Order\\Entities\\OrderItem::__construct<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#45\">App\\Domain\\Order\\Entities\\OrderItem::getId<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#50\">App\\Domain\\Order\\Entities\\OrderItem::getProductName<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#55\">App\\Domain\\Order\\Entities\\OrderItem::getProductSku<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#60\">App\\Domain\\Order\\Entities\\OrderItem::getQuantity<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#65\">App\\Domain\\Order\\Entities\\OrderItem::getUnitPrice<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#70\">App\\Domain\\Order\\Entities\\OrderItem::getDescription<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#75\">App\\Domain\\Order\\Entities\\OrderItem::getTotalPrice<\/a>"],[0,2,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#80\">App\\Domain\\Order\\Entities\\OrderItem::updateQuantity<\/a>"],[0,1,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#88\">App\\Domain\\Order\\Entities\\OrderItem::updateUnitPrice<\/a>"],[0,2,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#93\">App\\Domain\\Order\\Entities\\OrderItem::updateDescription<\/a>"],[100,1,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#98\">App\\Domain\\Order\\Entities\\OrderItem::toArray<\/a>"],[0,1,"<a href=\"Domain\/Order\/Entities\/OrderItem.php.html#111\">App\\Domain\\Order\\Entities\\OrderItem::equals<\/a>"],[100,1,"<a href=\"Domain\/Order\/Events\/OrderCreated.php.html#12\">App\\Domain\\Order\\Events\\OrderCreated::__construct<\/a>"],[100,1,"<a href=\"Domain\/Order\/Events\/OrderCreated.php.html#18\">App\\Domain\\Order\\Events\\OrderCreated::getOrder<\/a>"],[0,1,"<a href=\"Domain\/Order\/Events\/OrderCreated.php.html#23\">App\\Domain\\Order\\Events\\OrderCreated::occurredOn<\/a>"],[0,1,"<a href=\"Domain\/Order\/Events\/OrderCreated.php.html#28\">App\\Domain\\Order\\Events\\OrderCreated::eventName<\/a>"],[0,1,"<a href=\"Domain\/Order\/Exceptions\/OrderModificationException.php.html#26\">App\\Domain\\Order\\Exceptions\\OrderModificationException::withContext<\/a>"],[0,1,"<a href=\"Domain\/Order\/Exceptions\/OrderModificationException.php.html#33\">App\\Domain\\Order\\Exceptions\\OrderModificationException::getContext<\/a>"],[71.42857142857143,3,"<a href=\"Domain\/Order\/Services\/OrderPricingService.php.html#25\">App\\Domain\\Order\\Services\\OrderPricingService::calculateVolumeDiscount<\/a>"],[66.66666666666666,3,"<a href=\"Domain\/Order\/Services\/OrderPricingService.php.html#45\">App\\Domain\\Order\\Services\\OrderPricingService::calculateBulkItemDiscount<\/a>"],[100,1,"<a href=\"Domain\/Order\/Services\/OrderPricingService.php.html#62\">App\\Domain\\Order\\Services\\OrderPricingService::calculateFinalPrice<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/CustomerName.php.html#7\">App\\Domain\\Order\\ValueObjects\\CustomerName::__construct<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/CustomerName.php.html#13\">App\\Domain\\Order\\ValueObjects\\CustomerName::fromString<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/CustomerName.php.html#18\">App\\Domain\\Order\\ValueObjects\\CustomerName::getValue<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/CustomerName.php.html#23\">App\\Domain\\Order\\ValueObjects\\CustomerName::getFirstName<\/a>"],[100,2,"<a href=\"Domain\/Order\/ValueObjects\/CustomerName.php.html#29\">App\\Domain\\Order\\ValueObjects\\CustomerName::getLastName<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/CustomerName.php.html#35\">App\\Domain\\Order\\ValueObjects\\CustomerName::getInitials<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/CustomerName.php.html#41\">App\\Domain\\Order\\ValueObjects\\CustomerName::equals<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/CustomerName.php.html#46\">App\\Domain\\Order\\ValueObjects\\CustomerName::__toString<\/a>"],[66.66666666666666,5,"<a href=\"Domain\/Order\/ValueObjects\/CustomerName.php.html#51\">App\\Domain\\Order\\ValueObjects\\CustomerName::validate<\/a>"],[100,3,"<a href=\"Domain\/Order\/ValueObjects\/OrderId.php.html#7\">App\\Domain\\Order\\ValueObjects\\OrderId::__construct<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderId.php.html#15\">App\\Domain\\Order\\ValueObjects\\OrderId::fromInt<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderId.php.html#20\">App\\Domain\\Order\\ValueObjects\\OrderId::generate<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderId.php.html#25\">App\\Domain\\Order\\ValueObjects\\OrderId::getValue<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderId.php.html#30\">App\\Domain\\Order\\ValueObjects\\OrderId::isNull<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderId.php.html#35\">App\\Domain\\Order\\ValueObjects\\OrderId::isNotNull<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderId.php.html#40\">App\\Domain\\Order\\ValueObjects\\OrderId::equals<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderId.php.html#45\">App\\Domain\\Order\\ValueObjects\\OrderId::__toString<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderItemId.php.html#11\">App\\Domain\\Order\\ValueObjects\\OrderItemId::__construct<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderItemId.php.html#16\">App\\Domain\\Order\\ValueObjects\\OrderItemId::generate<\/a>"],[66.66666666666666,2,"<a href=\"Domain\/Order\/ValueObjects\/OrderItemId.php.html#21\">App\\Domain\\Order\\ValueObjects\\OrderItemId::fromString<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderItemId.php.html#29\">App\\Domain\\Order\\ValueObjects\\OrderItemId::getValue<\/a>"],[0,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderItemId.php.html#34\">App\\Domain\\Order\\ValueObjects\\OrderItemId::equals<\/a>"],[0,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderItemId.php.html#39\">App\\Domain\\Order\\ValueObjects\\OrderItemId::__toString<\/a>"],[100,2,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#21\">App\\Domain\\Order\\ValueObjects\\OrderStatus::__construct<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#35\">App\\Domain\\Order\\ValueObjects\\OrderStatus::fromString<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#40\">App\\Domain\\Order\\ValueObjects\\OrderStatus::pending<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#45\">App\\Domain\\Order\\ValueObjects\\OrderStatus::confirmed<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#50\">App\\Domain\\Order\\ValueObjects\\OrderStatus::shipped<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#55\">App\\Domain\\Order\\ValueObjects\\OrderStatus::delivered<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#60\">App\\Domain\\Order\\ValueObjects\\OrderStatus::cancelled<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#65\">App\\Domain\\Order\\ValueObjects\\OrderStatus::getValue<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#70\">App\\Domain\\Order\\ValueObjects\\OrderStatus::isPending<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#75\">App\\Domain\\Order\\ValueObjects\\OrderStatus::isConfirmed<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#80\">App\\Domain\\Order\\ValueObjects\\OrderStatus::isShipped<\/a>"],[0,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#85\">App\\Domain\\Order\\ValueObjects\\OrderStatus::isDelivered<\/a>"],[0,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#90\">App\\Domain\\Order\\ValueObjects\\OrderStatus::isCancelled<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#95\">App\\Domain\\Order\\ValueObjects\\OrderStatus::canTransitionTo<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#108\">App\\Domain\\Order\\ValueObjects\\OrderStatus::equals<\/a>"],[100,1,"<a href=\"Domain\/Order\/ValueObjects\/OrderStatus.php.html#113\">App\\Domain\\Order\\ValueObjects\\OrderStatus::__toString<\/a>"],[100,1,"<a href=\"Http\/Controllers\/Api\/OrderController.php.html#31\">App\\Http\\Controllers\\Api\\OrderController::__construct<\/a>"],[72.72727272727273,2,"<a href=\"Http\/Controllers\/Api\/OrderController.php.html#74\">App\\Http\\Controllers\\Api\\OrderController::store<\/a>"],[54.54545454545454,3,"<a href=\"Http\/Controllers\/Api\/OrderController.php.html#145\">App\\Http\\Controllers\\Api\\OrderController::show<\/a>"],[40,2,"<a href=\"Http\/Controllers\/Api\/OrderController.php.html#216\">App\\Http\\Controllers\\Api\\OrderController::index<\/a>"],[100,3,"<a href=\"Http\/Controllers\/Api\/OrderController.php.html#274\">App\\Http\\Controllers\\Api\\OrderController::update<\/a>"],[100,1,"<a href=\"Http\/Controllers\/Api\/OrderController.php.html#316\">App\\Http\\Controllers\\Api\\OrderController::destroy<\/a>"],[0,3,"<a href=\"Http\/Controllers\/Api\/OrderController.php.html#396\">App\\Http\\Controllers\\Api\\OrderController::processPayment<\/a>"],[0,3,"<a href=\"Http\/Controllers\/Api\/OrderController.php.html#488\">App\\Http\\Controllers\\Api\\OrderController::getPricing<\/a>"],[100,1,"<a href=\"Http\/Requests\/CreateOrderRequest.php.html#37\">App\\Http\\Requests\\CreateOrderRequest::authorize<\/a>"],[100,1,"<a href=\"Http\/Requests\/CreateOrderRequest.php.html#42\">App\\Http\\Requests\\CreateOrderRequest::rules<\/a>"],[100,1,"<a href=\"Http\/Requests\/CreateOrderRequest.php.html#53\">App\\Http\\Requests\\CreateOrderRequest::messages<\/a>"],[100,1,"<a href=\"Http\/Requests\/CreateOrderRequest.php.html#60\">App\\Http\\Requests\\CreateOrderRequest::getCustomerName<\/a>"],[100,1,"<a href=\"Http\/Requests\/UpdateOrderRequest.php.html#36\">App\\Http\\Requests\\UpdateOrderRequest::authorize<\/a>"],[100,1,"<a href=\"Http\/Requests\/UpdateOrderRequest.php.html#41\">App\\Http\\Requests\\UpdateOrderRequest::rules<\/a>"],[0,2,"<a href=\"Http\/Requests\/UpdateOrderRequest.php.html#52\">App\\Http\\Requests\\UpdateOrderRequest::getCustomerName<\/a>"],[100,1,"<a href=\"Http\/Requests\/UpdateOrderRequest.php.html#69\">App\\Http\\Requests\\UpdateOrderRequest::getOrderItems<\/a>"],[100,1,"<a href=\"Infrastructure\/Events\/LaravelDomainEventDispatcher.php.html#11\">App\\Infrastructure\\Events\\LaravelDomainEventDispatcher::__construct<\/a>"],[100,1,"<a href=\"Infrastructure\/Events\/LaravelDomainEventDispatcher.php.html#15\">App\\Infrastructure\\Events\\LaravelDomainEventDispatcher::dispatch<\/a>"],[0,1,"<a href=\"Infrastructure\/Events\/LaravelDomainEventDispatcher.php.html#20\">App\\Infrastructure\\Events\\LaravelDomainEventDispatcher::subscribe<\/a>"],[57.14285714285714,2,"<a href=\"Infrastructure\/Listeners\/SendOrderConfirmationEmail.php.html#12\">App\\Infrastructure\\Listeners\\SendOrderConfirmationEmail::handle<\/a>"],[40,3,"<a href=\"Infrastructure\/Presenters\/Api\/OrderPresenter.php.html#15\">App\\Infrastructure\\Presenters\\Api\\OrderPresenter::present<\/a>"],[100,1,"<a href=\"Infrastructure\/Presenters\/Api\/OrderPresenter.php.html#28\">App\\Infrastructure\\Presenters\\Api\\OrderPresenter::presentSingle<\/a>"],[0,1,"<a href=\"Infrastructure\/Presenters\/Api\/OrderPresenter.php.html#55\">App\\Infrastructure\\Presenters\\Api\\OrderPresenter::presentCollection<\/a>"],[100,1,"<a href=\"Infrastructure\/Presenters\/Api\/OrderPresenter.php.html#66\">App\\Infrastructure\\Presenters\\Api\\OrderPresenter::presentItems<\/a>"],[62.5,7,"<a href=\"Infrastructure\/Presenters\/Api\/OrderPresenter.php.html#87\">App\\Infrastructure\\Presenters\\Api\\OrderPresenter::getStatusLabel<\/a>"],[0,1,"<a href=\"Infrastructure\/Presenters\/Api\/OrderPresenter.php.html#99\">App\\Infrastructure\\Presenters\\Api\\OrderPresenter::calculateTotalValue<\/a>"],[0,1,"<a href=\"Infrastructure\/Presenters\/Api\/ResponsePresenter.php.html#14\">App\\Infrastructure\\Presenters\\Api\\ResponsePresenter::present<\/a>"],[100,1,"<a href=\"Infrastructure\/Presenters\/Api\/ResponsePresenter.php.html#23\">App\\Infrastructure\\Presenters\\Api\\ResponsePresenter::presentSuccess<\/a>"],[0,1,"<a href=\"Infrastructure\/Presenters\/Api\/ResponsePresenter.php.html#33\">App\\Infrastructure\\Presenters\\Api\\ResponsePresenter::presentError<\/a>"],[0,1,"<a href=\"Infrastructure\/Presenters\/Api\/ResponsePresenter.php.html#44\">App\\Infrastructure\\Presenters\\Api\\ResponsePresenter::presentCreated<\/a>"],[0,1,"<a href=\"Infrastructure\/Presenters\/Api\/ResponsePresenter.php.html#54\">App\\Infrastructure\\Presenters\\Api\\ResponsePresenter::presentNotFound<\/a>"],[0,1,"<a href=\"Infrastructure\/Presenters\/Api\/ResponsePresenter.php.html#64\">App\\Infrastructure\\Presenters\\Api\\ResponsePresenter::presentPaginated<\/a>"],[91.66666666666666,3,"<a href=\"Infrastructure\/Repositories\/Order\/EloquentOrderRepository.php.html#15\">App\\Infrastructure\\Repositories\\Order\\EloquentOrderRepository::save<\/a>"],[100,3,"<a href=\"Infrastructure\/Repositories\/Order\/EloquentOrderRepository.php.html#37\">App\\Infrastructure\\Repositories\\Order\\EloquentOrderRepository::findById<\/a>"],[100,2,"<a href=\"Infrastructure\/Repositories\/Order\/EloquentOrderRepository.php.html#63\">App\\Infrastructure\\Repositories\\Order\\EloquentOrderRepository::deleteById<\/a>"],[100,2,"<a href=\"Infrastructure\/Repositories\/Order\/EloquentOrderRepository.php.html#70\">App\\Infrastructure\\Repositories\\Order\\EloquentOrderRepository::list<\/a>"],[0,2,"<a href=\"Infrastructure\/Repositories\/Order\/EloquentOrderRepository.php.html#98\">App\\Infrastructure\\Repositories\\Order\\EloquentOrderRepository::findByTotalPriceRange<\/a>"],[100,1,"<a href=\"Infrastructure\/Services\/Order\/PaymentService.php.html#15\">App\\Infrastructure\\Services\\Order\\PaymentService::__construct<\/a>"],[0,3,"<a href=\"Infrastructure\/Services\/Order\/PaymentService.php.html#25\">App\\Infrastructure\\Services\\Order\\PaymentService::processPayment<\/a>"],[0,2,"<a href=\"Infrastructure\/Services\/Order\/PaymentService.php.html#80\">App\\Infrastructure\\Services\\Order\\PaymentService::processRefund<\/a>"],[0,1,"<a href=\"Infrastructure\/Services\/Order\/PaymentService.php.html#126\">App\\Infrastructure\\Services\\Order\\PaymentService::validatePaymentMethod<\/a>"],[0,2,"<a href=\"Infrastructure\/Services\/Order\/PaymentService.php.html#143\">App\\Infrastructure\\Services\\Order\\PaymentService::getPaymentStatus<\/a>"],[0,3,"<a href=\"Infrastructure\/Services\/Order\/PaymentService.php.html#171\">App\\Infrastructure\\Services\\Order\\PaymentService::callPaymentGateway<\/a>"],[0,2,"<a href=\"Infrastructure\/Services\/Order\/PaymentService.php.html#202\">App\\Infrastructure\\Services\\Order\\PaymentService::callRefundGateway<\/a>"],[0,1,"<a href=\"Infrastructure\/Services\/Order\/PaymentService.php.html#222\">App\\Infrastructure\\Services\\Order\\PaymentService::callStatusCheck<\/a>"],[0,1,"<a href=\"Infrastructure\/Services\/Order\/PaymentService.php.html#235\">App\\Infrastructure\\Services\\Order\\PaymentService::getSupportedPaymentMethods<\/a>"],[100,1,"<a href=\"Mail\/OrderConfirmation.php.html#16\">App\\Mail\\OrderConfirmation::__construct<\/a>"],[100,1,"<a href=\"Mail\/OrderConfirmation.php.html#21\">App\\Mail\\OrderConfirmation::build<\/a>"],[0,1,"<a href=\"Models\/User.php.html#41\">App\\Models\\User::casts<\/a>"],[100,1,"<a href=\"Providers\/AppServiceProvider.php.html#22\">App\\Providers\\AppServiceProvider::register<\/a>"],[100,1,"<a href=\"Providers\/AppServiceProvider.php.html#57\">App\\Providers\\AppServiceProvider::boot<\/a>"],[100,1,"<a href=\"Providers\/EventServiceProvider.php.html#17\">App\\Providers\\EventServiceProvider::boot<\/a>"]], 'Method Complexity'))
+      .transition()
+      .duration(500)
+      .call(chart);
+
+    nv.utils.windowResize(chart.update);
+
+    return chart;
+  });
+
+  function getComplexityData(data, label) {
+    var values = [];
+    $.each(data, function(key) {
+      var value = Math.round(data[key][0]*100) / 100;
+      values.push({
+        x: value,
+        y: data[key][1],
+        class: data[key][2],
+        size: 0.05,
+        shape: 'diamond'
+      });
+    });
+
+    return [
+      {
+        key: label,
+        values: values,
+        color: "#4572A7"
+      }
+    ];
+  }
+});
+  </script>
+ </body>
+</html>
